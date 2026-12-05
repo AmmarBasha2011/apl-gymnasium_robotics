@@ -1,0 +1,20 @@
+{
+  "name": "gymnasium_robotics",
+  "package": "gymnasium-robotics",
+  "version": "1.0.0",
+  "title": "مكتبة gymnasium_robotics — مكتبة gymnasium_robotics للغة APL للغة APL",
+  "description": "مكتبة gymnasium_robotics للغة APL. كلمات عربية للغة APL تلف حزمة gymnasium_robotics.",
+  "entry": "gymnasium_robotics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gymnasium-robotics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gymnasium_robotics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gymnasium_robotics"
+}
